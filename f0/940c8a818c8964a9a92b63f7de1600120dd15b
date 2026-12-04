@@ -1,0 +1,83 @@
+KubeArmor/core/kubeUpdate.go
+  s_a110c9ff9a8144::t_326c3780676b3f 583-587
+KubeArmor/feeder/feeder_test.go
+  s_a110c9ff9a8144::t_326c3780676b3f 466-508
+KubeArmor/feeder/policyMatcher.go
+  s_a110c9ff9a8144::t_326c3780676b3f 432-438
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "0.0.70",
+  "base_commit_sha": "f0940c8a818c8964a9a92b63f7de1600120dd15b",
+  "prompts": {},
+  "sessions": {
+    "s_a110c9ff9a8144": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "da4d06e0-bd00-465c-8196-197b636d2828",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "unknown",
+      "usage": [
+        {
+          "model": "claude-opus-5-5",
+          "input_tokens": 542,
+          "output_tokens": 165970,
+          "cache_read_tokens": 43599475,
+          "cache_write_5m_tokens": 0,
+          "cache_write_1h_tokens": 1044178,
+          "assistant_messages": 244,
+          "turns": 21,
+          "ai_wall_ms": 818210,
+          "first_ts": "2026-12-02T13:55:42.268Z",
+          "last_ts": "2026-12-04T07:10:29.600Z",
+          "session_total_output_tokens": 346863
+        }
+      ],
+      "tools": [
+        {
+          "tool": "Bash",
+          "model": "claude-opus-5-5",
+          "calls": 114,
+          "result_chars": 125030,
+          "result_input_tokens": 226,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 129336,
+          "call_output_tokens": 68479
+        },
+        {
+          "tool": "Edit",
+          "model": "claude-opus-5-5",
+          "calls": 4,
+          "result_chars": 563,
+          "result_input_tokens": 2,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 1247,
+          "call_output_tokens": 3947
+        },
+        {
+          "tool": "Read",
+          "model": "claude-opus-5-5",
+          "calls": 2,
+          "result_chars": 2581,
+          "result_input_tokens": 4,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 2435,
+          "call_output_tokens": 772
+        },
+        {
+          "tool": "Write",
+          "model": "claude-opus-5-5",
+          "calls": 1,
+          "result_chars": 214,
+          "result_input_tokens": 2,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 2214,
+          "call_output_tokens": 2075
+        }
+      ],
+      "accepted_lines": 55,
+      "overridden_lines": 0
+    }
+  }
+}
